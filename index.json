@@ -1,0 +1,316 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "SK",
+  "name": "Slovakia"
+ },
+ "at": "2026-12-09T12:14:14Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 401410,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12761,
+   "bytes": 899771,
+   "south": 47.5722,
+   "north": 48.0099
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12848,
+   "bytes": 899787,
+   "south": 48.0098,
+   "north": 48.1156
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12805,
+   "bytes": 899751,
+   "south": 48.1155,
+   "north": 48.1465
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 12782,
+   "bytes": 899796,
+   "south": 48.1464,
+   "north": 48.1607
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 12930,
+   "bytes": 899771,
+   "south": 48.1606,
+   "north": 48.1882
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 12869,
+   "bytes": 899761,
+   "south": 48.1881,
+   "north": 48.2222
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 12610,
+   "bytes": 899795,
+   "south": 48.2221,
+   "north": 48.2913
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 12662,
+   "bytes": 899736,
+   "south": 48.2912,
+   "north": 48.3381
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 13013,
+   "bytes": 899727,
+   "south": 48.338,
+   "north": 48.3821
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 12511,
+   "bytes": 899736,
+   "south": 48.3821,
+   "north": 48.4352
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 12910,
+   "bytes": 899735,
+   "south": 48.4352,
+   "north": 48.4818
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 12619,
+   "bytes": 899744,
+   "south": 48.4817,
+   "north": 48.5589
+  },
+  {
+   "file": "places/part-0013.json",
+   "count": 12777,
+   "bytes": 899768,
+   "south": 48.5588,
+   "north": 48.5962
+  },
+  {
+   "file": "places/part-0014.json",
+   "count": 12611,
+   "bytes": 899800,
+   "south": 48.5961,
+   "north": 48.6416
+  },
+  {
+   "file": "places/part-0015.json",
+   "count": 12589,
+   "bytes": 899726,
+   "south": 48.6415,
+   "north": 48.6909
+  },
+  {
+   "file": "places/part-0016.json",
+   "count": 13077,
+   "bytes": 899762,
+   "south": 48.6908,
+   "north": 48.7183
+  },
+  {
+   "file": "places/part-0017.json",
+   "count": 12827,
+   "bytes": 899778,
+   "south": 48.7182,
+   "north": 48.7381
+  },
+  {
+   "file": "places/part-0018.json",
+   "count": 12821,
+   "bytes": 899742,
+   "south": 48.738,
+   "north": 48.7671
+  },
+  {
+   "file": "places/part-0019.json",
+   "count": 12801,
+   "bytes": 899792,
+   "south": 48.767,
+   "north": 48.8091
+  },
+  {
+   "file": "places/part-0020.json",
+   "count": 12475,
+   "bytes": 899736,
+   "south": 48.809,
+   "north": 48.8641
+  },
+  {
+   "file": "places/part-0021.json",
+   "count": 12558,
+   "bytes": 899728,
+   "south": 48.864,
+   "north": 48.9093
+  },
+  {
+   "file": "places/part-0022.json",
+   "count": 12568,
+   "bytes": 899810,
+   "south": 48.9092,
+   "north": 48.9551
+  },
+  {
+   "file": "places/part-0023.json",
+   "count": 12427,
+   "bytes": 899736,
+   "south": 48.955,
+   "north": 48.9905
+  },
+  {
+   "file": "places/part-0024.json",
+   "count": 12211,
+   "bytes": 899746,
+   "south": 48.9904,
+   "north": 49.017
+  },
+  {
+   "file": "places/part-0025.json",
+   "count": 12466,
+   "bytes": 899743,
+   "south": 49.0169,
+   "north": 49.0543
+  },
+  {
+   "file": "places/part-0026.json",
+   "count": 12748,
+   "bytes": 899781,
+   "south": 49.0542,
+   "north": 49.0836
+  },
+  {
+   "file": "places/part-0027.json",
+   "count": 12667,
+   "bytes": 899738,
+   "south": 49.0835,
+   "north": 49.1214
+  },
+  {
+   "file": "places/part-0028.json",
+   "count": 12602,
+   "bytes": 899765,
+   "south": 49.1213,
+   "north": 49.1647
+  },
+  {
+   "file": "places/part-0029.json",
+   "count": 12505,
+   "bytes": 899734,
+   "south": 49.1646,
+   "north": 49.2136
+  },
+  {
+   "file": "places/part-0030.json",
+   "count": 12402,
+   "bytes": 899800,
+   "south": 49.2135,
+   "north": 49.2764
+  },
+  {
+   "file": "places/part-0031.json",
+   "count": 12271,
+   "bytes": 899755,
+   "south": 49.2763,
+   "north": 49.3801
+  },
+  {
+   "file": "places/part-0032.json",
+   "count": 8687,
+   "bytes": 641765,
+   "south": 49.3801,
+   "north": 49.6139
+  }
+ ],
+ "bytes": 28534315,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 105115,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 12131,
+    "bytes": 899803,
+    "south": 47.7324,
+    "north": 48.2524
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 12288,
+    "bytes": 899786,
+    "south": 48.2523,
+    "north": 48.4423
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 12348,
+    "bytes": 899762,
+    "south": 48.4422,
+    "north": 48.6016
+   },
+   {
+    "file": "cities/part-0004.json",
+    "count": 12377,
+    "bytes": 899736,
+    "south": 48.6015,
+    "north": 48.7426
+   },
+   {
+    "file": "cities/part-0005.json",
+    "count": 12406,
+    "bytes": 899787,
+    "south": 48.7425,
+    "north": 48.8837
+   },
+   {
+    "file": "cities/part-0006.json",
+    "count": 12456,
+    "bytes": 899731,
+    "south": 48.8836,
+    "north": 49.0318
+   },
+   {
+    "file": "cities/part-0007.json",
+    "count": 12528,
+    "bytes": 899749,
+    "south": 49.0317,
+    "north": 49.1626
+   },
+   {
+    "file": "cities/part-0008.json",
+    "count": 12535,
+    "bytes": 899749,
+    "south": 49.1625,
+    "north": 49.3264
+   },
+   {
+    "file": "cities/part-0009.json",
+    "count": 6046,
+    "bytes": 435103,
+    "south": 49.3263,
+    "north": 49.6106
+   }
+  ],
+  "bytes": 7633206
+ },
+ "repository": "civic-perks-osm-sk",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
