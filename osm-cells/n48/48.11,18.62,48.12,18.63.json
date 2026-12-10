@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.11,"west":18.62,"north":48.12,"east":18.63},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7622768637",48.11113,18.6244,"","amenity/atm"],["node/5165557775",48.11142,18.62478,"TAM Autohof","amenity/fuel"]]}

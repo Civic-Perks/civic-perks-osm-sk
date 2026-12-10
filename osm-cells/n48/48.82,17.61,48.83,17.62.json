@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.82,"west":17.61,"north":48.83,"east":17.62},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12433726517",48.82041,17.61975,"eBike Box","amenity/charging_station"],["way/1247589958",48.8216,17.61236,"","amenity/game_feeding"]]}

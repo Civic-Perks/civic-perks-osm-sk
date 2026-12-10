@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.31,"west":19.8,"north":48.32,"east":19.81},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1272671832",48.3104,19.80005,"DHZO Buzitka","amenity/fire_station"],["node/11817953672",48.31056,19.80013,"","emergency/defibrillator"]]}

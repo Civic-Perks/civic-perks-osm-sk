@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":49.19,"west":21.89,"north":49.2,"east":21.9},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1349721944",49.19023,21.89438,"","amenity/bus_station"],["node/12486007041",49.19152,21.89472,"","historic/memorial"]]}

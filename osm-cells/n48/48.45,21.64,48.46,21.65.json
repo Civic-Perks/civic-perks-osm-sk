@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.45,"west":21.64,"north":48.46,"east":21.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/659606339",48.45806,21.64428,"","amenity/fuel"],["way/1119866372",48.45969,21.64534,"Čerhov","public_transport/platform"]]}
